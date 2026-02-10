@@ -1,0 +1,15 @@
+# Ignore the virtual environment
+.venv/
+env/
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore the large dataset and final exports
+*.xlsx
+*.csv
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
